@@ -1,0 +1,408 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+.carousel-section {
+  width: 100%;
+  height: 95vh; /* bigger hero */
+  background: linear-gradient(90deg, #9f6ff5, #d990ff); /* darker gradient */
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+/* Content wrapper to limit width */
+.carousel-content-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative; /* for badges inside */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+   transform: translateY(-10%); 
+}
+
+/* LEFT BACKGROUND */
+.carousel-left-bg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 500px;
+  background-image: url("/images/carouselimg1.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+/* RIGHT BACKGROUND */
+.carousel-right-bg {
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 500px;
+  background-image: url("/images/carouselimg2.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+}
+
+/* CENTER TEXT */
+.carousel-center-text {
+  text-align: center;
+}
+
+.portfolio-title {
+  font-family: 'Roboto', sans-serif;
+  font-size: 13rem;
+  font-weight: 700;                 /* thicker weight for impact */
+  color: #fff;
+  letter-spacing: 2px;              /* adds some space between letters */
+  text-transform: uppercase;        /* ensures all caps */
+  line-height: 1;                   /* tighter line for big font */
+  margin-bottom: 20px;              /* spacing from Social Simba */
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.2); /* subtle lift effect */
+}
+
+.portfolio-brand {
+  position: absolute;
+  left: 50%;
+  bottom: -50px;
+  transform: translateX(-50%);
+  font-size: 8rem;
+  font-family: "Brush Script MT", cursive;
+  font-weight: 500;
+  white-space: nowrap;
+  background: linear-gradient(
+    90deg,
+    #6131e8 0%,
+    #7b5cf7 25%,
+    #a855f7 45%,
+    #be60ff 65%,
+    #c084fc 80%,
+    #ec4899 100%
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent;
+
+  /* Light subtle shadow for gentle lift */
+  text-shadow: 1px 1px 0px rgba(0, 0, 0, 0.15);
+}
+.services-rectangle {
+  position: absolute; /* Position relative to carousel-section */
+  top: 68%; /* Adjust so it's just below Social Simba */
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex; /* shrink-wrap content */
+  gap: 2rem;
+  padding: 10px 40px;
+  background: transparent;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1.4rem;
+  border: 1px solid #fff;
+  border-radius: 50px;
+  white-space: nowrap; /* keep all items in a single row */
+}
+.services-rectangle .service-item {
+  text-decoration: none;
+  color: #fff;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.services-rectangle .service-item:hover {
+ opacity: 0.9; 
+}
+.carouselfollow {
+  position: absolute; /* changed from fixed */
+  top: 60%;           /* center vertically in carousel */
+  left: 0;            /* align to left side of carousel */
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 10;        /* ensure it’s above carousel content */
+  margin-left: 30px;
+  gap: 10px;
+}
+/* Vertical text + arrow */
+.carouselfollow .vertical-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 0px;
+  transform: none;
+}
+
+.carouselfollow .vertical-text span {
+  font-weight: 600;
+  font-size: 25px;
+  color: #fff; /* solid black */
+  
+  /* keep vertical orientation */
+  transform: rotate(-90deg);
+  transform-origin: left center;
+  margin-left: 30px; 
+  
+}
+
+.carouselfollow .vertical-text .arrow-down {
+  font-size: 40px;
+  color: #fff; /* solid black */
+  margin-top: 0px;
+  transform: rotate(0deg); /* point straight down */
+  margin-left: -70px; 
+}
+
+/* Social icons stacked vertically */
+.carouselfollow .social-icons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 10px;
+  margin-left: -70px; 
+}
+
+.carouselfollow .social-icons a {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #be60ff, #6131e8);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  font-size: 20px;
+  box-shadow: 0 0px 0px rgba(0, 0, 0, 0.25); /* soft shadow */
+}
+.carousel-footer-url {
+  position: absolute;  /* relative to carousel-content-wrapper */
+  bottom: 10px;        /* distance from bottom of content wrapper */
+  right: 0;            /* align to right edge of max-width container */
+  font-size: 20px;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  margin-bottom: -200px; 
+  text-decoration: underline;
+}
+.carousel-footer-url a {
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.8px;
+  text-decoration: none;
+  font-size: 25px;
+  transition: all 0.3s ease;
+}
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  /* Hide background images */
+  .carousel-left-bg,
+  .carousel-right-bg {
+    display: none;
+  }
+
+  /* Reduce portfolio title & brand size */
+  .portfolio-title {
+    font-size: 70px; /* smaller on mobile */
+  }
+
+  .portfolio-brand {
+    font-size: 50px;
+    bottom: -25px; /* adjust vertical position */
+  }
+
+  .services-rectangle {
+    display: flex;
+    flex-direction: column; /* stack items vertically */
+    align-items: center;    /* center horizontally */
+    font-size: 10px;
+    gap: 0.8rem;            /* reduce spacing between items */
+    padding: 5px 10px;      /* smaller padding to reduce top/bottom space */
+    white-space: normal;    /* allow text wrapping */
+  }
+
+  /* Hide the "|" separators on mobile */
+  .services-rectangle a + a::before {
+    content: none;
+  }
+  /* Follow Us panel stays same position but smaller icons & text */
+  .carouselfollow {
+    top: 60%; /* same vertical position */
+    left: 0;
+    margin-left: 20px;
+    gap: 5px;
+  }
+
+  .carouselfollow .vertical-text span {
+    font-size: 16px;
+     margin-left: 0; 
+  }
+
+  .carouselfollow .vertical-text .arrow-down {
+    font-size: 25px;
+    margin-left: -70px;
+  }
+
+  .carouselfollow .social-icons {
+    flex-direction: column; /* keep vertical on mobile */
+    gap: 10px; /* spacing between icons */
+    margin-top: 10px;
+  }
+
+  .carouselfollow .social-icons a {
+    width: 30px;
+    height: 30px;
+    font-size: 16px;
+  }
+
+  /* Footer URL smaller but same place */
+  .carousel-footer-url {
+    font-size: 16px;
+    bottom: 10px;
+    right: 0;
+    padding-right: 30px; 
+    margin-bottom: -200px; /* smaller negative margin for mobile */
+  }
+
+  .carousel-footer-url a {
+    font-size: 17px;
+  }
+}
+.services-rectangle {
+  display: inline-flex; /* shrink-wrap content */
+  gap: 2rem;
+  padding: 10px 40px;
+  background: transparent;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1.4rem;
+  border: 1px solid #fff;
+  border-radius: 50px;
+  white-space: nowrap; /* keep all items in a single row */
+  justify-content: center;
+  margin-top: 100px; 
+}
+.services-rectangle .service-item {
+  text-decoration: none;
+  color: #fff;
+  border-radius: 50px;
+  padding: 5px 15px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+/* Desktop: keep separator visible */
+.separator {
+  margin: 0 0px;
+  color: #fff;
+}
+
+/* Mobile: hide separator */
+@media (max-width: 768px) {
+  .separator {
+    display: none;
+  }
+}
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  /* Hide background images */
+  .carousel-left-bg,
+  .carousel-right-bg {
+    display: none;
+  }
+
+  /* Reduce portfolio title & brand size */
+  .portfolio-title {
+    font-size: 70px; /* smaller on mobile */
+    margin-bottom: 50px; /* add a little spacing from top */
+  }
+
+  .portfolio-brand {
+    font-size: 50px;
+    bottom: -60px; /* move slightly higher */
+  }
+
+  /* Move entire carousel content a bit up */
+  .carousel-center-text {
+    transform: translateY(-70%); /* lift text to make space for services */
+  }
+
+  /* Services rectangle adjustments */
+  .services-rectangle {
+    display: flex;
+    flex-direction: column; /* stack items vertically */
+    align-items: center;    /* center horizontally */
+    font-size: 20px;        /* smaller font */
+    gap: 0.5rem;            /* reduce spacing between items */
+    padding: 5px 10px;      /* smaller padding */
+    white-space: normal;    /* allow text wrapping */
+    margin-top:-10px; 
+    padding: 10px 10px; 
+    border-radius:0; 
+  }
+
+  /* Hide the "|" separators on mobile */
+  .services-rectangle a + a::before {
+    content: none;
+  }
+
+  /* Footer URL smaller but same place */
+  .carousel-footer-url {
+    font-size: 16px;
+    bottom: 10px;
+    right: 0;
+    padding-right: 30px; 
+    margin-bottom: -250px;
+  }
+
+  .carousel-footer-url a {
+    font-size: 17px;
+  }
+}
+/* Extra small screens: smartphones */
+@media (max-width: 480px) {
+  /* Reduce portfolio title & brand */
+  .portfolio-title {
+    font-size: 50px; /* smaller than mobile */
+    margin-bottom: 30px;
+  }
+
+  .portfolio-brand {
+    font-size: 35px;
+    bottom: -40px; /* adjust vertical position */
+  }
+
+  /* Lift the carousel content a bit more */
+  .carousel-center-text {
+    transform: translateY(-75%); /* slightly higher */
+  }
+
+  /* Services rectangle adjustments */
+  .services-rectangle {
+    font-size: 16px;      /* smaller font */
+    gap: 0.3rem;          /* tighter spacing */
+    padding: 8px 8px;     /* compact padding */
+    margin-top: -5px;
+    border-radius: 0;     /* keep rectangle shape */
+  }
+
+  .services-rectangle .service-item {
+    padding: 3px 8px;     /* smaller clickable area */
+  }
+  /* Footer URL smaller but same place */
+  .carousel-footer-url {
+    font-size: 14px;
+    padding-right: 20px;
+    margin-bottom: -200px;
+  }
+
+  .carousel-footer-url a {
+    font-size: 15px;
+  }
+}
+

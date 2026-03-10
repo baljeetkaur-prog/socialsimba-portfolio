@@ -1,0 +1,281 @@
+/* SECTION */
+.tech-section {
+  width: 100%;
+  background: #fff;
+  padding: 100px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* LEFT BACKGROUND IMAGE */
+.tech-left-bg {
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 900px;
+  height: 900px;
+
+  background-image: url("/images/big_bg.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: left center;
+  pointer-events: none;
+  opacity: 0.5; 
+  z-index: 0;
+}
+
+/* CIRCLE SHAPES */
+.tech-circle {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+
+  background-image: url("/images/circle.png");
+  background-size: contain;
+  background-repeat: no-repeat;
+
+  opacity: 0.35;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Circle positions */
+.tech-circle1 {
+  top: 120px;
+  right: 120px;
+}
+
+.tech-circle2 {
+  bottom: 10px;
+  left: 80%;
+}
+
+/* CONTAINER */
+.tech-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+/* HEADING */
+.tech-heading {
+  text-align: center;
+  margin-bottom: 60px;
+  font-size: 40px;
+  font-weight: 700;
+}
+
+.gradient-text {
+  -webkit-text-fill-color: transparent;
+  color: #0000;
+  background: linear-gradient(
+    90deg,
+    #6131e8 0%,
+    #7b5cf7 25%,
+    #a855f7 45%,
+    #be60ff 65%,
+    #c084fc 80%,
+    #ec4899 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  margin-bottom: 5px;
+}
+
+/* WHITE BOX */
+.tech-box {
+
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 25px;
+}
+
+/* TECH CARD */
+.tech-card {
+  background: #fff;
+  padding: 25px 10px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+
+  box-shadow: 0 8px 30px rgba(0,0,0,0.06);
+  transition: all 0.3s ease;
+}
+ 
+
+.tech-card img {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+  margin-bottom: 12px;
+
+  transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.tech-card:hover img {
+  transform: scale(1.10);
+}
+
+.tech-card::before {
+  content: "";
+}
+
+/* TEXT */
+.tech-card p {
+  font-size: 15px;
+  font-weight: 500;
+  margin-top: auto;
+}
+.tech-card:hover {
+cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .tech-box {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .tech-box {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+/* MARQUEE SECTION */
+.tech-marquee {
+  width: 100%;
+  overflow: hidden;
+  margin-top: 80px;
+}
+
+/* TRACK */
+.tech-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeMove 60s linear infinite; /* slower */
+}
+/* TEXT */
+.tech-marquee-track span {
+  font-size: 80px;
+  font-weight: 700;
+  color: rgba(0,0,0,0.12);
+  white-space: nowrap;
+  margin-right: 80px;
+}
+
+/* ANIMATION */
+@keyframes marqueeMove {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+/* RESPONSIVE TECH SECTION */
+@media (max-width: 992px) {
+  /* Heading smaller */
+  .tech-heading {
+    font-size: 28px;  /* reduced from 40px */
+    margin-bottom: 40px;
+  }
+
+  /* White box grid: fewer columns */
+  .tech-box {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  /* Tech card text */
+  .tech-card p {
+    font-size: 14px;
+  }
+
+  /* Marquee text smaller */
+  .tech-marquee-track span {
+    font-size: 60px;
+    margin-right: 50px;
+  }
+
+  /* Background image smaller */
+  .tech-left-bg {
+    width: 600px;
+    height: 600px;
+    opacity: 0.35;
+  }
+
+  /* Circle shapes smaller */
+  .tech-circle {
+    width: 80px;
+    height: 80px;
+  }
+
+  .tech-circle1 {
+    top: 80px;
+    right: 80px;
+  }
+
+  .tech-circle2 {
+    bottom: 5px;
+    left: 70%;
+  }
+}
+
+@media (max-width: 600px) {
+  /* White box grid: 2 columns */
+  .tech-box {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+
+  /* Tech card text smaller */
+  .tech-card p {
+    font-size: 13px;
+  }
+
+  /* Marquee text smaller */
+  .tech-marquee-track span {
+    font-size: 40px;
+    margin-right: 30px;
+  }
+
+  /* Background image smaller */
+  .tech-left-bg {
+    width: 400px;
+    height: 400px;
+    opacity: 0.25;
+  }
+
+  /* Circle shapes smaller */
+  .tech-circle {
+    width: 60px;
+    height: 60px;
+  }
+
+  .tech-circle1 {
+    top: 50px;
+    right: 50px;
+  }
+
+  .tech-circle2 {
+    bottom: 0;
+    left: 60%;
+  }
+}
+/* MOBILE SPECIFIC ADJUSTMENTS */
+@media (max-width: 600px) {
+  .tech-section {
+    padding: 10px 15px; /* reduced top/bottom padding on mobile */
+  }
+
+  .tech-marquee {
+    margin-top: 30px; /* reduce spacing above marquee */
+  }
+}

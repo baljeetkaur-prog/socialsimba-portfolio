@@ -1,0 +1,143 @@
+/* SECTION */
+
+.why-section{
+  width:100%;
+  padding:0px 20px;
+  background:#f3e8ff;
+}
+
+/* CONTAINER */
+
+.why-container{
+  max-width:1200px;
+  margin:auto;
+
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:60px;
+  align-items:center;
+}
+
+/* IMAGE */
+
+.why-image img{
+  width:550px;
+  height:600px;
+}
+
+/* GRID */
+
+.why-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+}
+
+/* ITEM */
+
+.why-item{
+  display:flex;
+  gap:15px;
+}
+
+/* ICON */
+
+.why-icon{
+  font-size:30px;
+  color:#be60ff;
+  margin-top:5px;
+}
+
+/* TEXT */
+
+.why-item h4{
+  font-size:20px;
+  font-weight:600;
+  margin-bottom:5px;
+}
+
+.why-item p{
+  font-size:16px;
+  color:#555;
+  line-height:1.7;
+}
+
+/* RESPONSIVE */
+
+@media (max-width:900px){
+
+  .why-container{
+    grid-template-columns:1fr;
+  }
+
+  .why-grid{
+    grid-template-columns:1fr;
+  }
+
+}
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .why-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "content"
+      "image";
+    gap: 40px; /* space between content and image */
+  }
+
+  .why-content {
+    grid-area: content;
+  }
+
+  .why-image {
+    grid-area: image;
+    display: flex;
+    justify-content: center; /* center the image */
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr; /* stack items vertically */
+  }
+
+  .why-image img {
+    width: 100%;
+    height: auto; /* maintain aspect ratio */
+    max-width: 600px; /* optional: limit max width */
+  }
+}
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .why-section {
+    padding: 40px 20px 0px; /* add space top & bottom */
+  }
+
+  .why-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "content"
+      "image";
+    gap: 40px; /* space between content and image */
+  }
+
+  .why-content {
+    grid-area: content;
+  }
+
+  .why-image {
+    grid-area: image;
+    display: flex;
+    justify-content: center; /* center the image */
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr; /* stack items vertically */
+  }
+
+  .why-image img {
+    width: 100%;       /* responsive width */
+    height: 500px;      /* maintain aspect ratio */
+    max-width: 400px;  /* limit height for mobile */
+  }
+}

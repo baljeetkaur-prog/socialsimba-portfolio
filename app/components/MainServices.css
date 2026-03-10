@@ -1,0 +1,129 @@
+.services-section {
+  width: 100%;
+  padding: 100px 20px;
+  position: relative;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+/* container */
+.services-container {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.services-heading {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 60px;
+}
+
+/* grid */
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* cards */
+.service-card {
+  background: #fff;
+  border: 2px solid;
+
+  border-image: linear-gradient(
+    90deg,
+    #6131e8,
+    #7b5cf7,
+    #a855f7,
+    #be60ff,
+    #c084fc,
+    #ec4899
+  ) 1;
+
+  padding: 25px;
+  transition: transform 0.3s ease;
+}
+.service-card:hover{
+  cursor: pointer;
+}
+
+.service-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.enquire-btn {
+  background: #be60ff;
+  color: #fff;
+  border: 1px solid transparent; 
+  padding: 12px 12px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.enquire-btn:hover{
+  background: #000;
+}
+.gradient-text {
+  background: linear-gradient(
+    90deg,
+    #6131e8 0%,
+    #7b5cf7 25%,
+    #a855f7 45%,
+    #be60ff 65%,
+    #c084fc 80%,
+    #ec4899 100%
+  );
+
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+
+  -webkit-background-clip: text;
+  background-clip: text;
+
+  margin-bottom: 5px;
+}
+.servicemain-title{
+  font-size: 20px; 
+  font-weight:700; 
+  margin-bottom: 15px; 
+  line-height: 1.4; 
+}
+.servicemain-desc{
+  font-size: 15px; 
+  color: #555; 
+  line-height: 1.7; 
+}
+@media (max-width: 992px) {
+  /* Make heading slightly smaller */
+  .services-heading {
+    font-size: 28px;       /* reduced from 40px */
+    margin-bottom: 40px;   /* reduce spacing */
+  }
+
+  /* Make the gradient span inside heading slightly smaller */
+  .services-heading .gradient-text {
+    font-size: 28px;
+  }
+
+  /* Stack service cards vertically */
+  .services-grid {
+    grid-template-columns: 1fr; /* 1 column */
+    gap: 20px;                  /* slightly smaller gap */
+  }
+
+  /* Optional: adjust padding inside service cards for mobile */
+  .service-card {
+    padding: 20px;
+  }
+}
+.enquire-btn svg {
+  font-size: 1.4rem; /* increase as needed */
+}
